@@ -14,8 +14,8 @@ on:
         type: boolean
         default: false
   #schedule:
-    # Sweeper fallback: every 30 min, 07:00–18:59 UTC, Mon–Fri.
-    #- cron: '*/30 7-18 * * 1-5'
+  # Sweeper fallback: every 30 min, 07:00–18:59 UTC, Mon–Fri.
+  #- cron: '*/30 7-18 * * 1-5'
 
 # Serialize intake so dispatch + cron cannot race past the WIP limit.
 concurrency:
