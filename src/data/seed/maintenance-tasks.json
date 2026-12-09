@@ -1,0 +1,25 @@
+[
+  {
+    "id": "task-001",
+    "siteId": "site-004",
+    "title": "Clean rooftop panels",
+    "dueOn": "2026-12-10",
+    "assignee": "M. Jansen",
+    "status": "in_progress"
+  },
+  {
+    "id": "task-002",
+    "siteId": "site-006",
+    "title": "Replace grid relay",
+    "dueOn": "2026-12-05",
+    "status": "open"
+  },
+  {
+    "id": "task-003",
+    "siteId": "site-008",
+    "title": "Annual inverter inspection",
+    "dueOn": "2026-12-20",
+    "assignee": "R. Costa",
+    "status": "open"
+  }
+]

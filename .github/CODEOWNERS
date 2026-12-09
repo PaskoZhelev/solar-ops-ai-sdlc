@@ -1,0 +1,7 @@
+# Humans own merge. Every PR needs an owner review; automation and agent context get explicit owners.
+*                       @PaskoZhelev
+/.github/               @PaskoZhelev
+/scripts/               @PaskoZhelev
+/AGENTS.md              @PaskoZhelev
+/eslint.config.js       @PaskoZhelev
+/vite.config.ts         @PaskoZhelev

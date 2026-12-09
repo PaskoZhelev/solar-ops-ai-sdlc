@@ -1,0 +1,267 @@
+[
+  {
+    "id": "site-001",
+    "name": "Sunvale Plains",
+    "city": "Seville",
+    "country": "Spain",
+    "lat": 37.3891,
+    "lon": -5.9845,
+    "capacityKw": 4800,
+    "status": "operational",
+    "commissionedOn": "2019-04-15",
+    "inverters": [
+      {
+        "id": "site-001-inv-1",
+        "model": "SunMax 250",
+        "ratedKw": 1200,
+        "panelCount": 2667,
+        "status": "ok"
+      },
+      {
+        "id": "site-001-inv-2",
+        "model": "VoltEdge 500",
+        "ratedKw": 1200,
+        "panelCount": 2667,
+        "status": "ok"
+      },
+      {
+        "id": "site-001-inv-3",
+        "model": "HelioCore 1000",
+        "ratedKw": 1200,
+        "panelCount": 2667,
+        "status": "ok"
+      },
+      {
+        "id": "site-001-inv-4",
+        "model": "Fronius Tauro 100",
+        "ratedKw": 1200,
+        "panelCount": 2667,
+        "status": "ok"
+      }
+    ]
+  },
+  {
+    "id": "site-002",
+    "name": "alpine Ridge",
+    "city": "Innsbruck",
+    "country": "Austria",
+    "lat": 47.2692,
+    "lon": 11.4041,
+    "capacityKw": 1250,
+    "status": "operational",
+    "commissionedOn": "2021-07-01",
+    "inverters": [
+      {
+        "id": "site-002-inv-1",
+        "model": "VoltEdge 500",
+        "ratedKw": 625,
+        "panelCount": 1389,
+        "status": "ok"
+      },
+      {
+        "id": "site-002-inv-2",
+        "model": "HelioCore 1000",
+        "ratedKw": 625,
+        "panelCount": 1389,
+        "status": "ok"
+      }
+    ]
+  },
+  {
+    "id": "site-003",
+    "name": "Zeta Farm",
+    "city": "Plovdiv",
+    "country": "Bulgaria",
+    "lat": 42.1354,
+    "lon": 24.7453,
+    "capacityKw": 3200,
+    "status": "degraded",
+    "commissionedOn": "2020-09-30",
+    "inverters": [
+      {
+        "id": "site-003-inv-1",
+        "model": "HelioCore 1000",
+        "ratedKw": 1067,
+        "panelCount": 2371,
+        "status": "warning"
+      },
+      {
+        "id": "site-003-inv-2",
+        "model": "Fronius Tauro 100",
+        "ratedKw": 1067,
+        "panelCount": 2371,
+        "status": "ok"
+      },
+      {
+        "id": "site-003-inv-3",
+        "model": "SunMax 250",
+        "ratedKw": 1067,
+        "panelCount": 2371,
+        "status": "ok"
+      }
+    ]
+  },
+  {
+    "id": "site-004",
+    "name": "Harbor Rooftops",
+    "city": "Rotterdam",
+    "country": "Netherlands",
+    "lat": 51.9244,
+    "lon": 4.4777,
+    "capacityKw": 850,
+    "status": "maintenance",
+    "commissionedOn": "2022-03-01",
+    "inverters": [
+      {
+        "id": "site-004-inv-1",
+        "model": "Fronius Tauro 100",
+        "ratedKw": 425,
+        "panelCount": 944,
+        "status": "ok"
+      },
+      {
+        "id": "site-004-inv-2",
+        "model": "SunMax 250",
+        "ratedKw": 425,
+        "panelCount": 944,
+        "status": "warning"
+      }
+    ]
+  },
+  {
+    "id": "site-005",
+    "name": "Desert Bloom",
+    "city": "Phoenix",
+    "country": "United States",
+    "lat": 33.4484,
+    "lon": -112.074,
+    "capacityKw": 6500,
+    "status": "operational",
+    "commissionedOn": "2018-01-01",
+    "inverters": [
+      {
+        "id": "site-005-inv-1",
+        "model": "SunMax 250",
+        "ratedKw": 1625,
+        "panelCount": 3611,
+        "status": "ok"
+      },
+      {
+        "id": "site-005-inv-2",
+        "model": "VoltEdge 500",
+        "ratedKw": 1625,
+        "panelCount": 3611,
+        "status": "ok"
+      },
+      {
+        "id": "site-005-inv-3",
+        "model": "HelioCore 1000",
+        "ratedKw": 1625,
+        "panelCount": 3611,
+        "status": "ok"
+      },
+      {
+        "id": "site-005-inv-4",
+        "model": "Fronius Tauro 100",
+        "ratedKw": 1625,
+        "panelCount": 3611,
+        "status": "ok"
+      }
+    ]
+  },
+  {
+    "id": "site-006",
+    "name": "Northwind Array",
+    "city": "Aarhus",
+    "country": "Denmark",
+    "lat": 56.1629,
+    "lon": 10.2039,
+    "capacityKw": 1900,
+    "status": "offline",
+    "commissionedOn": "2023-05-20",
+    "inverters": [
+      {
+        "id": "site-006-inv-1",
+        "model": "VoltEdge 500",
+        "ratedKw": 633,
+        "panelCount": 1407,
+        "status": "fault"
+      },
+      {
+        "id": "site-006-inv-2",
+        "model": "HelioCore 1000",
+        "ratedKw": 633,
+        "panelCount": 1407,
+        "status": "fault"
+      },
+      {
+        "id": "site-006-inv-3",
+        "model": "Fronius Tauro 100",
+        "ratedKw": 633,
+        "panelCount": 1407,
+        "status": "fault"
+      }
+    ]
+  },
+  {
+    "id": "site-007",
+    "name": "Mesa Verde Solar",
+    "city": "Albuquerque",
+    "country": "United States",
+    "lat": 35.0844,
+    "lon": -106.6504,
+    "capacityKw": 2750,
+    "status": "operational",
+    "commissionedOn": "2020-11-11",
+    "inverters": [
+      {
+        "id": "site-007-inv-1",
+        "model": "HelioCore 1000",
+        "ratedKw": 917,
+        "panelCount": 2038,
+        "status": "ok"
+      },
+      {
+        "id": "site-007-inv-2",
+        "model": "Fronius Tauro 100",
+        "ratedKw": 917,
+        "panelCount": 2038,
+        "status": "ok"
+      },
+      {
+        "id": "site-007-inv-3",
+        "model": "SunMax 250",
+        "ratedKw": 917,
+        "panelCount": 2038,
+        "status": "ok"
+      }
+    ]
+  },
+  {
+    "id": "site-008",
+    "name": "Coastal Point",
+    "city": "Lisbon",
+    "country": "Portugal",
+    "lat": 38.7223,
+    "lon": -9.1393,
+    "capacityKw": 1400,
+    "status": "maintenance",
+    "commissionedOn": "2021-12-31",
+    "inverters": [
+      {
+        "id": "site-008-inv-1",
+        "model": "Fronius Tauro 100",
+        "ratedKw": 700,
+        "panelCount": 1556,
+        "status": "ok"
+      },
+      {
+        "id": "site-008-inv-2",
+        "model": "SunMax 250",
+        "ratedKw": 700,
+        "panelCount": 1556,
+        "status": "warning"
+      }
+    ]
+  }
+]

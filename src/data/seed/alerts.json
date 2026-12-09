@@ -1,0 +1,82 @@
+[
+  {
+    "id": "alert-001",
+    "siteId": "site-006",
+    "severity": "critical",
+    "message": "All inverters offline — grid connection lost",
+    "createdAt": "2026-12-07T06:12:00Z",
+    "acknowledged": false
+  },
+  {
+    "id": "alert-002",
+    "siteId": "site-003",
+    "severity": "warning",
+    "message": "Inverter site-003-inv-1 output 30% below expected",
+    "createdAt": "2026-12-06T13:45:00Z",
+    "acknowledged": false
+  },
+  {
+    "id": "alert-003",
+    "siteId": "site-004",
+    "severity": "info",
+    "message": "Scheduled panel cleaning in progress",
+    "createdAt": "2026-12-05T08:00:00Z",
+    "acknowledged": true
+  },
+  {
+    "id": "alert-004",
+    "siteId": "site-008",
+    "severity": "info",
+    "message": "Maintenance window started",
+    "createdAt": "2026-12-04T07:30:00Z",
+    "acknowledged": true
+  },
+  {
+    "id": "alert-005",
+    "siteId": "site-005",
+    "severity": "warning",
+    "message": "Module temperature above 75 °C",
+    "createdAt": "2026-12-03T14:20:00Z",
+    "acknowledged": false
+  },
+  {
+    "id": "alert-006",
+    "siteId": "site-001",
+    "severity": "info",
+    "message": "Firmware update available for SunMax 250",
+    "createdAt": "2026-12-02T10:00:00Z",
+    "acknowledged": true
+  },
+  {
+    "id": "alert-007",
+    "siteId": "site-007",
+    "severity": "warning",
+    "message": "String 4 insulation resistance low",
+    "createdAt": "2026-12-01T09:15:00Z",
+    "acknowledged": false
+  },
+  {
+    "id": "alert-008",
+    "siteId": "site-002",
+    "severity": "info",
+    "message": "Snow cover detected on array",
+    "createdAt": "2026-11-30T07:05:00Z",
+    "acknowledged": true
+  },
+  {
+    "id": "alert-009",
+    "siteId": "site-006",
+    "severity": "critical",
+    "message": "Communication timeout with data logger",
+    "createdAt": "2026-11-29T22:40:00Z",
+    "acknowledged": false
+  },
+  {
+    "id": "alert-010",
+    "siteId": "site-003",
+    "severity": "warning",
+    "message": "Tracker motor fault on row 12",
+    "createdAt": "2026-11-28T11:10:00Z",
+    "acknowledged": true
+  }
+]

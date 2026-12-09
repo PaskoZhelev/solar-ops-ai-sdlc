@@ -1,0 +1,12 @@
+node_modules
+dist
+coverage
+*.log
+.DS_Store
+.env
+.env.*
+!.env.example
+
+# Local-only planning material (never committed)
+.local/
+SOLAR-OPS-DESIGN.md

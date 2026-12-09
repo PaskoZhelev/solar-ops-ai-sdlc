@@ -1,0 +1,62 @@
+name: AI task (mirrored from Jira)
+description: Shape of issues created by jira-intake. Prefer creating work in Jira; use this only for manual tests of the agent flow.
+title: '[SOLAR-] '
+labels: ['ai-agent']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues for AI agents are normally created automatically by `jira-intake.yml` from a Jira ticket in **Ready for AI**.
+        Jira stays the source of truth. Title format: `[SOLAR-123] Short summary`.
+  - type: input
+    id: jira
+    attributes:
+      label: Jira ticket URL
+      placeholder: https://<site>.atlassian.net/browse/SOLAR-123
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type
+      options: [Story, Bug, Task]
+    validations:
+      required: true
+  - type: dropdown
+    id: agent
+    attributes:
+      label: Custom agent
+      options: [solar-implementer, solar-bugfixer, solar-test-writer]
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Why this matters and where in the app it lives.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce / Expected / Actual (bugs only)
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: Given / When / Then, one per line.
+      value: |
+        - [ ] Given …, when …, then …
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Out of scope
+  - type: markdown
+    attributes:
+      value: |
+        ### Agent contract
+        - PR title `[SOLAR-123] summary`, PR template filled in, AC checklist ticked.
+        - `npm run verify` passes; unit tests only where the ticket asks.
+        - No new dependencies; no edits to `.github/workflows/**` or `scripts/**`.

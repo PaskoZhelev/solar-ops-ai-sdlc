@@ -1,0 +1,1202 @@
+[
+  {
+    "siteId": "site-001",
+    "daysAgo": 1,
+    "kwh": 13203
+  },
+  {
+    "siteId": "site-001",
+    "daysAgo": 2,
+    "kwh": 18236
+  },
+  {
+    "siteId": "site-001",
+    "daysAgo": 3,
+    "kwh": 20260
+  },
+  {
+    "siteId": "site-001",
+    "daysAgo": 4,
+    "kwh": 15728
+  },
+  {
+    "siteId": "site-001",
+    "daysAgo": 5,
+    "kwh": 16812
+  },
+  {
+    "siteId": "site-001",
+    "daysAgo": 6,
+    "kwh": 15084
+  },
+  {
+    "siteId": "site-001",
+    "daysAgo": 7,
+    "kwh": 22568
+  },
+  {
+    "siteId": "site-001",
+    "daysAgo": 8,
+    "kwh": 18118
+  },
+  {
+    "siteId": "site-001",
+    "daysAgo": 9,
+    "kwh": 18292
+  },
+  {
+    "siteId": "site-001",
+    "daysAgo": 10,
+    "kwh": 15668
+  },
+  {
+    "siteId": "site-001",
+    "daysAgo": 11,
+    "kwh": 14228
+  },
+  {
+    "siteId": "site-001",
+    "daysAgo": 12,
+    "kwh": 21029
+  },
+  {
+    "siteId": "site-001",
+    "daysAgo": 13,
+    "kwh": 21845
+  },
+  {
+    "siteId": "site-001",
+    "daysAgo": 14,
+    "kwh": 17539
+  },
+  {
+    "siteId": "site-001",
+    "daysAgo": 15,
+    "kwh": 15556
+  },
+  {
+    "siteId": "site-001",
+    "daysAgo": 16,
+    "kwh": 15575
+  },
+  {
+    "siteId": "site-001",
+    "daysAgo": 17,
+    "kwh": 15007
+  },
+  {
+    "siteId": "site-001",
+    "daysAgo": 18,
+    "kwh": 16304
+  },
+  {
+    "siteId": "site-001",
+    "daysAgo": 19,
+    "kwh": 14193
+  },
+  {
+    "siteId": "site-001",
+    "daysAgo": 20,
+    "kwh": 20951
+  },
+  {
+    "siteId": "site-001",
+    "daysAgo": 21,
+    "kwh": 18330
+  },
+  {
+    "siteId": "site-001",
+    "daysAgo": 22,
+    "kwh": 21307
+  },
+  {
+    "siteId": "site-001",
+    "daysAgo": 23,
+    "kwh": 20275
+  },
+  {
+    "siteId": "site-001",
+    "daysAgo": 24,
+    "kwh": 13952
+  },
+  {
+    "siteId": "site-001",
+    "daysAgo": 25,
+    "kwh": 18374
+  },
+  {
+    "siteId": "site-001",
+    "daysAgo": 26,
+    "kwh": 14458
+  },
+  {
+    "siteId": "site-001",
+    "daysAgo": 27,
+    "kwh": 21480
+  },
+  {
+    "siteId": "site-001",
+    "daysAgo": 28,
+    "kwh": 17660
+  },
+  {
+    "siteId": "site-001",
+    "daysAgo": 29,
+    "kwh": 17731
+  },
+  {
+    "siteId": "site-001",
+    "daysAgo": 30,
+    "kwh": 17520
+  },
+  {
+    "siteId": "site-002",
+    "daysAgo": 1,
+    "kwh": 4021
+  },
+  {
+    "siteId": "site-002",
+    "daysAgo": 2,
+    "kwh": 3468
+  },
+  {
+    "siteId": "site-002",
+    "daysAgo": 3,
+    "kwh": 3495
+  },
+  {
+    "siteId": "site-002",
+    "daysAgo": 4,
+    "kwh": 5921
+  },
+  {
+    "siteId": "site-002",
+    "daysAgo": 5,
+    "kwh": 5726
+  },
+  {
+    "siteId": "site-002",
+    "daysAgo": 6,
+    "kwh": 5402
+  },
+  {
+    "siteId": "site-002",
+    "daysAgo": 7,
+    "kwh": 4865
+  },
+  {
+    "siteId": "site-002",
+    "daysAgo": 8,
+    "kwh": 5361
+  },
+  {
+    "siteId": "site-002",
+    "daysAgo": 9,
+    "kwh": 4996
+  },
+  {
+    "siteId": "site-002",
+    "daysAgo": 10,
+    "kwh": 4298
+  },
+  {
+    "siteId": "site-002",
+    "daysAgo": 11,
+    "kwh": 4377
+  },
+  {
+    "siteId": "site-002",
+    "daysAgo": 12,
+    "kwh": 4105
+  },
+  {
+    "siteId": "site-002",
+    "daysAgo": 13,
+    "kwh": 4317
+  },
+  {
+    "siteId": "site-002",
+    "daysAgo": 14,
+    "kwh": 5040
+  },
+  {
+    "siteId": "site-002",
+    "daysAgo": 15,
+    "kwh": 4347
+  },
+  {
+    "siteId": "site-002",
+    "daysAgo": 16,
+    "kwh": 3570
+  },
+  {
+    "siteId": "site-002",
+    "daysAgo": 17,
+    "kwh": 4759
+  },
+  {
+    "siteId": "site-002",
+    "daysAgo": 18,
+    "kwh": 3832
+  },
+  {
+    "siteId": "site-002",
+    "daysAgo": 19,
+    "kwh": 4572
+  },
+  {
+    "siteId": "site-002",
+    "daysAgo": 20,
+    "kwh": 4261
+  },
+  {
+    "siteId": "site-002",
+    "daysAgo": 21,
+    "kwh": 3919
+  },
+  {
+    "siteId": "site-002",
+    "daysAgo": 22,
+    "kwh": 3599
+  },
+  {
+    "siteId": "site-002",
+    "daysAgo": 23,
+    "kwh": 5904
+  },
+  {
+    "siteId": "site-002",
+    "daysAgo": 24,
+    "kwh": 4803
+  },
+  {
+    "siteId": "site-002",
+    "daysAgo": 25,
+    "kwh": 3660
+  },
+  {
+    "siteId": "site-002",
+    "daysAgo": 26,
+    "kwh": 5921
+  },
+  {
+    "siteId": "site-002",
+    "daysAgo": 27,
+    "kwh": 4522
+  },
+  {
+    "siteId": "site-002",
+    "daysAgo": 28,
+    "kwh": 5191
+  },
+  {
+    "siteId": "site-002",
+    "daysAgo": 29,
+    "kwh": 3904
+  },
+  {
+    "siteId": "site-002",
+    "daysAgo": 30,
+    "kwh": 4797
+  },
+  {
+    "siteId": "site-003",
+    "daysAgo": 1,
+    "kwh": 10620
+  },
+  {
+    "siteId": "site-003",
+    "daysAgo": 2,
+    "kwh": 7011
+  },
+  {
+    "siteId": "site-003",
+    "daysAgo": 3,
+    "kwh": 9225
+  },
+  {
+    "siteId": "site-003",
+    "daysAgo": 4,
+    "kwh": 7949
+  },
+  {
+    "siteId": "site-003",
+    "daysAgo": 5,
+    "kwh": 8127
+  },
+  {
+    "siteId": "site-003",
+    "daysAgo": 6,
+    "kwh": 9507
+  },
+  {
+    "siteId": "site-003",
+    "daysAgo": 7,
+    "kwh": 6958
+  },
+  {
+    "siteId": "site-003",
+    "daysAgo": 8,
+    "kwh": 9792
+  },
+  {
+    "siteId": "site-003",
+    "daysAgo": 9,
+    "kwh": 9771
+  },
+  {
+    "siteId": "site-003",
+    "daysAgo": 10,
+    "kwh": 6597
+  },
+  {
+    "siteId": "site-003",
+    "daysAgo": 11,
+    "kwh": 6293
+  },
+  {
+    "siteId": "site-003",
+    "daysAgo": 12,
+    "kwh": 6760
+  },
+  {
+    "siteId": "site-003",
+    "daysAgo": 13,
+    "kwh": 9016
+  },
+  {
+    "siteId": "site-003",
+    "daysAgo": 14,
+    "kwh": 7864
+  },
+  {
+    "siteId": "site-003",
+    "daysAgo": 15,
+    "kwh": 7277
+  },
+  {
+    "siteId": "site-003",
+    "daysAgo": 16,
+    "kwh": 8430
+  },
+  {
+    "siteId": "site-003",
+    "daysAgo": 17,
+    "kwh": 8495
+  },
+  {
+    "siteId": "site-003",
+    "daysAgo": 18,
+    "kwh": 6624
+  },
+  {
+    "siteId": "site-003",
+    "daysAgo": 19,
+    "kwh": 10567
+  },
+  {
+    "siteId": "site-003",
+    "daysAgo": 20,
+    "kwh": 7722
+  },
+  {
+    "siteId": "site-003",
+    "daysAgo": 21,
+    "kwh": 9602
+  },
+  {
+    "siteId": "site-003",
+    "daysAgo": 22,
+    "kwh": 7349
+  },
+  {
+    "siteId": "site-003",
+    "daysAgo": 23,
+    "kwh": 9146
+  },
+  {
+    "siteId": "site-003",
+    "daysAgo": 24,
+    "kwh": 10260
+  },
+  {
+    "siteId": "site-003",
+    "daysAgo": 25,
+    "kwh": 8249
+  },
+  {
+    "siteId": "site-003",
+    "daysAgo": 26,
+    "kwh": 8135
+  },
+  {
+    "siteId": "site-003",
+    "daysAgo": 27,
+    "kwh": 10288
+  },
+  {
+    "siteId": "site-003",
+    "daysAgo": 28,
+    "kwh": 8254
+  },
+  {
+    "siteId": "site-003",
+    "daysAgo": 29,
+    "kwh": 10538
+  },
+  {
+    "siteId": "site-003",
+    "daysAgo": 30,
+    "kwh": 7594
+  },
+  {
+    "siteId": "site-004",
+    "daysAgo": 1,
+    "kwh": 1475
+  },
+  {
+    "siteId": "site-004",
+    "daysAgo": 2,
+    "kwh": 1524
+  },
+  {
+    "siteId": "site-004",
+    "daysAgo": 3,
+    "kwh": 1440
+  },
+  {
+    "siteId": "site-004",
+    "daysAgo": 4,
+    "kwh": 1314
+  },
+  {
+    "siteId": "site-004",
+    "daysAgo": 5,
+    "kwh": 1497
+  },
+  {
+    "siteId": "site-004",
+    "daysAgo": 6,
+    "kwh": 1296
+  },
+  {
+    "siteId": "site-004",
+    "daysAgo": 7,
+    "kwh": 1144
+  },
+  {
+    "siteId": "site-004",
+    "daysAgo": 8,
+    "kwh": 1169
+  },
+  {
+    "siteId": "site-004",
+    "daysAgo": 9,
+    "kwh": 1147
+  },
+  {
+    "siteId": "site-004",
+    "daysAgo": 10,
+    "kwh": 1239
+  },
+  {
+    "siteId": "site-004",
+    "daysAgo": 11,
+    "kwh": 1320
+  },
+  {
+    "siteId": "site-004",
+    "daysAgo": 12,
+    "kwh": 1379
+  },
+  {
+    "siteId": "site-004",
+    "daysAgo": 13,
+    "kwh": 978
+  },
+  {
+    "siteId": "site-004",
+    "daysAgo": 14,
+    "kwh": 1268
+  },
+  {
+    "siteId": "site-004",
+    "daysAgo": 15,
+    "kwh": 1245
+  },
+  {
+    "siteId": "site-004",
+    "daysAgo": 16,
+    "kwh": 941
+  },
+  {
+    "siteId": "site-004",
+    "daysAgo": 17,
+    "kwh": 1412
+  },
+  {
+    "siteId": "site-004",
+    "daysAgo": 18,
+    "kwh": 1199
+  },
+  {
+    "siteId": "site-004",
+    "daysAgo": 19,
+    "kwh": 1239
+  },
+  {
+    "siteId": "site-004",
+    "daysAgo": 20,
+    "kwh": 1572
+  },
+  {
+    "siteId": "site-004",
+    "daysAgo": 21,
+    "kwh": 1020
+  },
+  {
+    "siteId": "site-004",
+    "daysAgo": 22,
+    "kwh": 1226
+  },
+  {
+    "siteId": "site-004",
+    "daysAgo": 23,
+    "kwh": 1134
+  },
+  {
+    "siteId": "site-004",
+    "daysAgo": 24,
+    "kwh": 1214
+  },
+  {
+    "siteId": "site-004",
+    "daysAgo": 25,
+    "kwh": 1101
+  },
+  {
+    "siteId": "site-004",
+    "daysAgo": 26,
+    "kwh": 1184
+  },
+  {
+    "siteId": "site-004",
+    "daysAgo": 27,
+    "kwh": 1418
+  },
+  {
+    "siteId": "site-004",
+    "daysAgo": 28,
+    "kwh": 1571
+  },
+  {
+    "siteId": "site-004",
+    "daysAgo": 29,
+    "kwh": 947
+  },
+  {
+    "siteId": "site-004",
+    "daysAgo": 30,
+    "kwh": 1260
+  },
+  {
+    "siteId": "site-005",
+    "daysAgo": 1,
+    "kwh": 28556
+  },
+  {
+    "siteId": "site-005",
+    "daysAgo": 2,
+    "kwh": 24800
+  },
+  {
+    "siteId": "site-005",
+    "daysAgo": 3,
+    "kwh": 19513
+  },
+  {
+    "siteId": "site-005",
+    "daysAgo": 4,
+    "kwh": 23079
+  },
+  {
+    "siteId": "site-005",
+    "daysAgo": 5,
+    "kwh": 19549
+  },
+  {
+    "siteId": "site-005",
+    "daysAgo": 6,
+    "kwh": 28436
+  },
+  {
+    "siteId": "site-005",
+    "daysAgo": 7,
+    "kwh": 22967
+  },
+  {
+    "siteId": "site-005",
+    "daysAgo": 8,
+    "kwh": 18866
+  },
+  {
+    "siteId": "site-005",
+    "daysAgo": 9,
+    "kwh": 25644
+  },
+  {
+    "siteId": "site-005",
+    "daysAgo": 10,
+    "kwh": 22252
+  },
+  {
+    "siteId": "site-005",
+    "daysAgo": 11,
+    "kwh": 21172
+  },
+  {
+    "siteId": "site-005",
+    "daysAgo": 12,
+    "kwh": 22899
+  },
+  {
+    "siteId": "site-005",
+    "daysAgo": 13,
+    "kwh": 21958
+  },
+  {
+    "siteId": "site-005",
+    "daysAgo": 14,
+    "kwh": 25890
+  },
+  {
+    "siteId": "site-005",
+    "daysAgo": 15,
+    "kwh": 20530
+  },
+  {
+    "siteId": "site-005",
+    "daysAgo": 16,
+    "kwh": 21573
+  },
+  {
+    "siteId": "site-005",
+    "daysAgo": 17,
+    "kwh": 30734
+  },
+  {
+    "siteId": "site-005",
+    "daysAgo": 18,
+    "kwh": 20428
+  },
+  {
+    "siteId": "site-005",
+    "daysAgo": 19,
+    "kwh": 26479
+  },
+  {
+    "siteId": "site-005",
+    "daysAgo": 20,
+    "kwh": 24559
+  },
+  {
+    "siteId": "site-005",
+    "daysAgo": 21,
+    "kwh": 28074
+  },
+  {
+    "siteId": "site-005",
+    "daysAgo": 22,
+    "kwh": 19528
+  },
+  {
+    "siteId": "site-005",
+    "daysAgo": 23,
+    "kwh": 22531
+  },
+  {
+    "siteId": "site-005",
+    "daysAgo": 24,
+    "kwh": 20766
+  },
+  {
+    "siteId": "site-005",
+    "daysAgo": 25,
+    "kwh": 21760
+  },
+  {
+    "siteId": "site-005",
+    "daysAgo": 26,
+    "kwh": 20062
+  },
+  {
+    "siteId": "site-005",
+    "daysAgo": 27,
+    "kwh": 30309
+  },
+  {
+    "siteId": "site-005",
+    "daysAgo": 28,
+    "kwh": 27310
+  },
+  {
+    "siteId": "site-005",
+    "daysAgo": 29,
+    "kwh": 25536
+  },
+  {
+    "siteId": "site-005",
+    "daysAgo": 30,
+    "kwh": 24604
+  },
+  {
+    "siteId": "site-006",
+    "daysAgo": 1,
+    "kwh": 0
+  },
+  {
+    "siteId": "site-006",
+    "daysAgo": 2,
+    "kwh": 0
+  },
+  {
+    "siteId": "site-006",
+    "daysAgo": 3,
+    "kwh": 0
+  },
+  {
+    "siteId": "site-006",
+    "daysAgo": 4,
+    "kwh": 0
+  },
+  {
+    "siteId": "site-006",
+    "daysAgo": 5,
+    "kwh": 6777
+  },
+  {
+    "siteId": "site-006",
+    "daysAgo": 6,
+    "kwh": 6856
+  },
+  {
+    "siteId": "site-006",
+    "daysAgo": 7,
+    "kwh": 6448
+  },
+  {
+    "siteId": "site-006",
+    "daysAgo": 8,
+    "kwh": 6565
+  },
+  {
+    "siteId": "site-006",
+    "daysAgo": 9,
+    "kwh": 5638
+  },
+  {
+    "siteId": "site-006",
+    "daysAgo": 10,
+    "kwh": 7995
+  },
+  {
+    "siteId": "site-006",
+    "daysAgo": 11,
+    "kwh": 6781
+  },
+  {
+    "siteId": "site-006",
+    "daysAgo": 12,
+    "kwh": 5264
+  },
+  {
+    "siteId": "site-006",
+    "daysAgo": 13,
+    "kwh": 6560
+  },
+  {
+    "siteId": "site-006",
+    "daysAgo": 14,
+    "kwh": 7264
+  },
+  {
+    "siteId": "site-006",
+    "daysAgo": 15,
+    "kwh": 5954
+  },
+  {
+    "siteId": "site-006",
+    "daysAgo": 16,
+    "kwh": 8532
+  },
+  {
+    "siteId": "site-006",
+    "daysAgo": 17,
+    "kwh": 8694
+  },
+  {
+    "siteId": "site-006",
+    "daysAgo": 18,
+    "kwh": 8892
+  },
+  {
+    "siteId": "site-006",
+    "daysAgo": 19,
+    "kwh": 8244
+  },
+  {
+    "siteId": "site-006",
+    "daysAgo": 20,
+    "kwh": 6111
+  },
+  {
+    "siteId": "site-006",
+    "daysAgo": 21,
+    "kwh": 7163
+  },
+  {
+    "siteId": "site-006",
+    "daysAgo": 22,
+    "kwh": 5974
+  },
+  {
+    "siteId": "site-006",
+    "daysAgo": 23,
+    "kwh": 8536
+  },
+  {
+    "siteId": "site-006",
+    "daysAgo": 24,
+    "kwh": 8312
+  },
+  {
+    "siteId": "site-006",
+    "daysAgo": 25,
+    "kwh": 8967
+  },
+  {
+    "siteId": "site-006",
+    "daysAgo": 26,
+    "kwh": 6533
+  },
+  {
+    "siteId": "site-006",
+    "daysAgo": 27,
+    "kwh": 7613
+  },
+  {
+    "siteId": "site-006",
+    "daysAgo": 28,
+    "kwh": 7788
+  },
+  {
+    "siteId": "site-006",
+    "daysAgo": 29,
+    "kwh": 8616
+  },
+  {
+    "siteId": "site-006",
+    "daysAgo": 30,
+    "kwh": 5692
+  },
+  {
+    "siteId": "site-007",
+    "daysAgo": 1,
+    "kwh": 11303
+  },
+  {
+    "siteId": "site-007",
+    "daysAgo": 2,
+    "kwh": 13044
+  },
+  {
+    "siteId": "site-007",
+    "daysAgo": 3,
+    "kwh": 12929
+  },
+  {
+    "siteId": "site-007",
+    "daysAgo": 4,
+    "kwh": 8279
+  },
+  {
+    "siteId": "site-007",
+    "daysAgo": 5,
+    "kwh": 9593
+  },
+  {
+    "siteId": "site-007",
+    "daysAgo": 6,
+    "kwh": 7785
+  },
+  {
+    "siteId": "site-007",
+    "daysAgo": 7,
+    "kwh": 10548
+  },
+  {
+    "siteId": "site-007",
+    "daysAgo": 8,
+    "kwh": 8523
+  },
+  {
+    "siteId": "site-007",
+    "daysAgo": 9,
+    "kwh": 10342
+  },
+  {
+    "siteId": "site-007",
+    "daysAgo": 10,
+    "kwh": 8421
+  },
+  {
+    "siteId": "site-007",
+    "daysAgo": 11,
+    "kwh": 11924
+  },
+  {
+    "siteId": "site-007",
+    "daysAgo": 12,
+    "kwh": 8938
+  },
+  {
+    "siteId": "site-007",
+    "daysAgo": 13,
+    "kwh": 8753
+  },
+  {
+    "siteId": "site-007",
+    "daysAgo": 14,
+    "kwh": 9419
+  },
+  {
+    "siteId": "site-007",
+    "daysAgo": 15,
+    "kwh": 11662
+  },
+  {
+    "siteId": "site-007",
+    "daysAgo": 16,
+    "kwh": 9841
+  },
+  {
+    "siteId": "site-007",
+    "daysAgo": 17,
+    "kwh": 12828
+  },
+  {
+    "siteId": "site-007",
+    "daysAgo": 18,
+    "kwh": 10725
+  },
+  {
+    "siteId": "site-007",
+    "daysAgo": 19,
+    "kwh": 10048
+  },
+  {
+    "siteId": "site-007",
+    "daysAgo": 20,
+    "kwh": 11068
+  },
+  {
+    "siteId": "site-007",
+    "daysAgo": 21,
+    "kwh": 12717
+  },
+  {
+    "siteId": "site-007",
+    "daysAgo": 22,
+    "kwh": 10272
+  },
+  {
+    "siteId": "site-007",
+    "daysAgo": 23,
+    "kwh": 10093
+  },
+  {
+    "siteId": "site-007",
+    "daysAgo": 24,
+    "kwh": 8032
+  },
+  {
+    "siteId": "site-007",
+    "daysAgo": 25,
+    "kwh": 11706
+  },
+  {
+    "siteId": "site-007",
+    "daysAgo": 26,
+    "kwh": 8395
+  },
+  {
+    "siteId": "site-007",
+    "daysAgo": 27,
+    "kwh": 10708
+  },
+  {
+    "siteId": "site-007",
+    "daysAgo": 28,
+    "kwh": 10897
+  },
+  {
+    "siteId": "site-007",
+    "daysAgo": 29,
+    "kwh": 9456
+  },
+  {
+    "siteId": "site-007",
+    "daysAgo": 30,
+    "kwh": 9703
+  },
+  {
+    "siteId": "site-008",
+    "daysAgo": 1,
+    "kwh": 1789
+  },
+  {
+    "siteId": "site-008",
+    "daysAgo": 2,
+    "kwh": 2454
+  },
+  {
+    "siteId": "site-008",
+    "daysAgo": 3,
+    "kwh": 2079
+  },
+  {
+    "siteId": "site-008",
+    "daysAgo": 4,
+    "kwh": 2267
+  },
+  {
+    "siteId": "site-008",
+    "daysAgo": 5,
+    "kwh": 2110
+  },
+  {
+    "siteId": "site-008",
+    "daysAgo": 6,
+    "kwh": 1604
+  },
+  {
+    "siteId": "site-008",
+    "daysAgo": 7,
+    "kwh": 2246
+  },
+  {
+    "siteId": "site-008",
+    "daysAgo": 8,
+    "kwh": 2295
+  },
+  {
+    "siteId": "site-008",
+    "daysAgo": 9,
+    "kwh": 1710
+  },
+  {
+    "siteId": "site-008",
+    "daysAgo": 10,
+    "kwh": 2438
+  },
+  {
+    "siteId": "site-008",
+    "daysAgo": 11,
+    "kwh": 1779
+  },
+  {
+    "siteId": "site-008",
+    "daysAgo": 12,
+    "kwh": 1595
+  },
+  {
+    "siteId": "site-008",
+    "daysAgo": 13,
+    "kwh": 2055
+  },
+  {
+    "siteId": "site-008",
+    "daysAgo": 14,
+    "kwh": 2367
+  },
+  {
+    "siteId": "site-008",
+    "daysAgo": 15,
+    "kwh": 2619
+  },
+  {
+    "siteId": "site-008",
+    "daysAgo": 16,
+    "kwh": 2140
+  },
+  {
+    "siteId": "site-008",
+    "daysAgo": 17,
+    "kwh": 1588
+  },
+  {
+    "siteId": "site-008",
+    "daysAgo": 18,
+    "kwh": 2264
+  },
+  {
+    "siteId": "site-008",
+    "daysAgo": 19,
+    "kwh": 1967
+  },
+  {
+    "siteId": "site-008",
+    "daysAgo": 20,
+    "kwh": 2098
+  },
+  {
+    "siteId": "site-008",
+    "daysAgo": 21,
+    "kwh": 1951
+  },
+  {
+    "siteId": "site-008",
+    "daysAgo": 22,
+    "kwh": 1966
+  },
+  {
+    "siteId": "site-008",
+    "daysAgo": 23,
+    "kwh": 2487
+  },
+  {
+    "siteId": "site-008",
+    "daysAgo": 24,
+    "kwh": 2488
+  },
+  {
+    "siteId": "site-008",
+    "daysAgo": 25,
+    "kwh": 2564
+  },
+  {
+    "siteId": "site-008",
+    "daysAgo": 26,
+    "kwh": 2160
+  },
+  {
+    "siteId": "site-008",
+    "daysAgo": 27,
+    "kwh": 1599
+  },
+  {
+    "siteId": "site-008",
+    "daysAgo": 28,
+    "kwh": 2361
+  },
+  {
+    "siteId": "site-008",
+    "daysAgo": 29,
+    "kwh": 1832
+  },
+  {
+    "siteId": "site-008",
+    "daysAgo": 30,
+    "kwh": 2230
+  }
+]

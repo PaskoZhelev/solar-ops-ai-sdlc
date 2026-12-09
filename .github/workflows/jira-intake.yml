@@ -1,0 +1,60 @@
+name: jira-intake
+
+on:
+  repository_dispatch:
+    types: [jira-ticket-ready]
+  workflow_dispatch:
+    inputs:
+      issueKey:
+        description: 'Jira key, e.g. SOLAR-7 (blank = sweep the "Ready for AI" queue)'
+        required: false
+        type: string
+      dryRun:
+        description: 'Dry run: evaluate DoR / WIP / duplicates only, change nothing'
+        type: boolean
+        default: false
+  schedule:
+    # Sweeper fallback: every 30 min, 07:00–18:59 UTC, Mon–Fri.
+    - cron: '*/30 7-18 * * 1-5'
+
+# Serialize intake so dispatch + cron cannot race past the WIP limit.
+concurrency:
+  group: jira-intake
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+  issues: write
+  actions: write # Path B only: dispatch agent-run.yml
+
+jobs:
+  intake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - run: npm ci --ignore-scripts
+
+      - name: Run intake
+        # Untrusted inputs are passed via env only — never interpolated into the script.
+        run: npx tsx scripts/jira/intake.ts
+        env:
+          ISSUE_KEY: ${{ github.event.client_payload.issueKey || inputs.issueKey }}
+          DRY_RUN: ${{ inputs.dryRun || 'false' }}
+          JIRA_BASE_URL: ${{ vars.JIRA_BASE_URL }}
+          JIRA_SITE_URL: ${{ vars.JIRA_SITE_URL }}
+          JIRA_PROJECT_KEY: ${{ vars.JIRA_PROJECT_KEY }}
+          JIRA_STORY_POINTS_FIELD: ${{ vars.JIRA_STORY_POINTS_FIELD }}
+          JIRA_USER_EMAIL: ${{ secrets.JIRA_USER_EMAIL }}
+          JIRA_API_TOKEN: ${{ secrets.JIRA_API_TOKEN }}
+          AI_WIP_LIMIT: ${{ vars.AI_WIP_LIMIT || '2' }}
+          AGENT_RUNTIME: ${{ vars.AGENT_RUNTIME || 'actions-cli' }}
+          BASE_BRANCH: ${{ github.event.repository.default_branch }}
+          COPILOT_ASSIGN_TOKEN: ${{ secrets.COPILOT_ASSIGN_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}

@@ -1,0 +1,36 @@
+name: pr-guardrails
+
+# Runs the PR's own code with a read-only token (never pull_request_target).
+# Changes to this file or scripts/guardrails/** are flagged as sensitive and owned via CODEOWNERS.
+on:
+  pull_request:
+    types: [opened, edited, synchronize, reopened, ready_for_review, labeled, unlabeled]
+
+permissions:
+  contents: read
+  pull-requests: write
+
+concurrency:
+  group: pr-guardrails-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  # Job id is a required status check ("pr-guardrails") — do not rename.
+  pr-guardrails:
+    name: pr-guardrails
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - run: npm ci --ignore-scripts
+
+      - name: Check PR
+        run: npx tsx scripts/guardrails/check-pr.ts
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
