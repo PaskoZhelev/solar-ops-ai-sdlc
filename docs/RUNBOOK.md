@@ -46,6 +46,8 @@ Every workflow writes a **job summary** on its Actions run page — start there.
 
 ## Jira not syncing
 
+- `jira-sync` run shows **startup_failure** on PR events: GitHub's default policy blocks `pull_request_target` in
+  public repos. Add the allow policy from [SETUP §3b](SETUP.md#3b-allow-pull_request_target-for-jira-sync).
 - `jira-sync` couldn't find a key: the PR title must start with `[SOLAR-n]` (agent PRs always do).
 - Warning `→ "Done": unavailable`: your Jira workflow lacks that transition — enable "Allow all statuses to transition
   to this one" on the target status.

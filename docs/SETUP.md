@@ -57,6 +57,20 @@ git push -u origin main
 - [ ] Require status checks: `build-test` and `pr-guardrails` (they show up in the picker after they ran once — add
       them after your first agent PR if they're not listed yet).
 
+### 3b. Allow `pull_request_target` for jira-sync
+
+Since 2026-12-02 GitHub blocks `pull_request_target` in public repos by default, so `jira-sync` runs end as
+`startup_failure`. `jira-sync` needs this event: the workflow and scripts are always taken from `main`, so code in a PR
+never runs with your Jira secrets. It never checks out PR code.
+
+**Settings → Actions → Policies → New policy**:
+
+- [ ] Name: `allow-jira-sync-pull_request_target`, enforcement **Active**.
+- [ ] Target: this repository, workflow `.github/workflows/jira-sync.yml` only.
+- [ ] **Restrict events** → allow `pull_request_target`, `pull_request_review`, `workflow_run`.
+
+✅ The next PR open/merge shows a green `jira-sync` run (check **Policy insights** if it's still blocked).
+
 ## 4. Tokens (GitHub)
 
 Create two **fine-grained personal access tokens** at <https://github.com/settings/personal-access-tokens/new>,
@@ -156,6 +170,7 @@ in **Settings → Copilot → Cloud agent**. Iterate by commenting `@copilot …
 | Copilot CLI in Actions                    | `npm i -g @github/copilot`; auth via `COPILOT_GITHUB_TOKEN` = fine-grained PAT with **Copilot Requests**; `copilot -p … --agent <name> --allow-tool … --deny-tool … --no-ask-user -s` | docs.github.com → _Automating tasks with Copilot CLI and GitHub Actions_, _CLI programmatic reference_ |
 | Custom agents                             | `.github/agents/*.agent.md`, front matter `name`, `description` (required), `tools`                                                                                                   | docs.github.com → _Custom agents configuration_                                                        |
 | Workflow triggers                         | Events from `GITHUB_TOKEN` don't start workflows, except `workflow_dispatch` / `repository_dispatch`                                                                                  | docs.github.com → _Triggering a workflow_                                                              |
+| `pull_request_target` policy               | Blocked by default in public repos since 2026-12-02; allow it with a repository Actions policy (Settings → Actions → Policies → Restrict events)                                      | docs.github.com → _Securely using pull_request_target_, _Governing execution of GitHub Actions workflows_ |
 | Cloud agent assignment (optional runtime) | `POST /repos/{o}/{r}/issues/{n}/assignees` with `copilot-swe-agent[bot]` + `agent_assignment.custom_agent`                                                                            | docs.github.com → _Using Copilot cloud agent via the API_ (preview)                                    |
 | Jira search                               | `POST /rest/api/3/search/jql`                                                                                                                                                         | developer.atlassian.com → _Issue search_                                                               |
 | Jira transitions                          | `GET/POST /rest/api/3/issue/{key}/transitions`, matched by target status name                                                                                                         | developer.atlassian.com                                                                                |
