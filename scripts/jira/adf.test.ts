@@ -68,6 +68,16 @@ describe('adfToMarkdown', () => {
 });
 
 describe('textToAdf', () => {
+  it('produces a valid ADF document root (top-level version, no attrs)', () => {
+    const adf = textToAdf('Hello');
+    expect(adf).toMatchObject({ version: 1, type: 'doc' });
+    expect(adf.attrs).toBeUndefined();
+  });
+
+  it('keeps blank lines as empty paragraphs without empty text nodes', () => {
+    expect(textToAdf('a\n\nb').content?.[1]).toEqual({ type: 'paragraph', content: [] });
+  });
+
   it('creates one paragraph per line and links URLs', () => {
     const adf = textToAdf('Hello\nRun: https://github.com/run/1');
     expect(adf.content).toHaveLength(2);

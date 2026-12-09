@@ -1,6 +1,8 @@
 /** Subset of Jira Cloud REST v3 shapes used by the automation. */
 
 export interface AdfNode {
+  /** Only on the root `doc` node (always 1). */
+  version?: number;
   type: string;
   text?: string;
   content?: AdfNode[];

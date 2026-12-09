@@ -177,5 +177,5 @@ export function textToAdf(text: string): AdfNode {
       ),
     };
   });
-  return { type: 'doc', attrs: { version: 1 }, content: paragraphs };
+  return { version: 1, type: 'doc', content: paragraphs };
 }
