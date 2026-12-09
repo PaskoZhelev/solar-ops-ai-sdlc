@@ -1,9 +1,7 @@
 import type { Alert, ProductionReading, Site } from './types';
 
 export function totalCapacityKw(sites: readonly Site[]): number {
-  return sites
-    .filter((site) => site.status !== 'maintenance')
-    .reduce((sum, site) => sum + site.capacityKw, 0);
+  return sites.reduce((sum, site) => sum + site.capacityKw, 0);
 }
 
 export function totalPanelCount(site: Site): number {
