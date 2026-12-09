@@ -113,6 +113,8 @@ export async function runIntake(input: IntakeInput, deps: IntakeDeps): Promise<I
   const dor = checkDefinitionOfReady(issue);
   if (!dor.ready) {
     note(`Definition of Ready failed:\n${dor.problems.map((p) => `  - ${p}`).join('\n')}`);
+    const preview = issue.descriptionMarkdown.slice(0, 1500).replace(/`/g, "'");
+    note(`Description as parsed (first 1500 chars):\n\`\`\`\n${preview || '(empty)'}\n\`\`\``);
     if (!input.dryRun) {
       await jira.transitionTo(key, STATUS.needsRefinement);
       await jira.addComment(

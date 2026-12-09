@@ -1,6 +1,78 @@
 import { describe, expect, it } from 'vitest';
+import { checkDefinitionOfReady } from './dor';
 import { normalizeIssue, renderGitHubIssue } from './issue';
-import type { JiraIssue, NormalizedIssue } from './types';
+import type { AdfNode, JiraIssue, NormalizedIssue } from './types';
+
+describe('normalizeIssue with wiki markup left over from CSV import', () => {
+  const wiki = [
+    'h2. Context',
+    'Dashboard KPI.',
+    'h2. Steps to reproduce',
+    '# Reset demo data',
+    '# Open the Dashboard',
+    'h2. Expected',
+    'Full total.',
+    'h2. Actual',
+    'Lower total.',
+    'h2. Acceptance Criteria',
+    '* Total equals the sum of all sites',
+    '* A unit test is added',
+  ];
+  const text = (t: string): AdfNode => ({ type: 'text', text: t });
+  const bug = (description: AdfNode): JiraIssue => ({
+    key: 'SOLAR-19',
+    fields: {
+      summary: 'Total capacity bug',
+      issuetype: { name: 'Bug' },
+      labels: ['ai-agent'],
+      status: { name: 'Ready for AI' },
+      description,
+    },
+  });
+  const ready = (description: AdfNode) =>
+    checkDefinitionOfReady(normalizeIssue(bug(description), 'u'));
+
+  it('accepts wiki markup as separate paragraphs', () => {
+    const doc: AdfNode = {
+      type: 'doc',
+      content: wiki.map((line) => ({ type: 'paragraph', content: [text(line)] })),
+    };
+    expect(ready(doc)).toEqual({ ready: true, problems: [] });
+  });
+
+  it('accepts wiki markup collapsed into a single heading', () => {
+    const [, ...rest] = wiki;
+    const doc: AdfNode = {
+      type: 'doc',
+      content: [
+        { type: 'heading', attrs: { level: 2 }, content: [text(['Context', ...rest].join(' '))] },
+      ],
+    };
+    expect(ready(doc)).toEqual({ ready: true, problems: [] });
+  });
+
+  it('accepts wiki markup in one paragraph with hard breaks', () => {
+    const content = wiki.flatMap((line, i) =>
+      i === 0 ? [text(line)] : [{ type: 'hardBreak' }, text(line)],
+    );
+    expect(ready({ type: 'doc', content: [{ type: 'paragraph', content }] })).toEqual({
+      ready: true,
+      problems: [],
+    });
+  });
+
+  it('renders wiki headings and lists as Markdown for the agent', () => {
+    const doc: AdfNode = {
+      type: 'doc',
+      content: [{ type: 'paragraph', content: [text(wiki.join(' '))] }],
+    };
+    const md = normalizeIssue(bug(doc), 'u').descriptionMarkdown;
+    expect(md).toContain(
+      '## Acceptance Criteria\n- Total equals the sum of all sites\n- A unit test is added',
+    );
+    expect(md).toContain('## Steps to reproduce\n1. Reset demo data\n1. Open the Dashboard');
+  });
+});
 
 const raw: JiraIssue = {
   key: 'SOLAR-14',

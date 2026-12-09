@@ -143,6 +143,27 @@ function plainText(node: AdfNode): string {
 
 const URL_PATTERN = /(https?:\/\/[^\s)]+)/g;
 
+const WIKI_HEADING = /(^|\s)h[1-6]\.\s/;
+
+/**
+ * Converts Jira wiki markup that survived as plain text (e.g. from a CSV import) into Markdown:
+ * `h2. Title` → `## Title`, `* item` → `- item`, `# item` → `1. item`. Handles text where the
+ * line breaks were lost. Text without wiki headings is returned unchanged.
+ */
+export function wikiMarkupToMarkdown(text: string): string {
+  if (!WIKI_HEADING.test(text)) return text;
+  return text
+    .replace(/[ \t]+(h[1-6]\.\s)/g, '\n$1')
+    .replace(/[ \t]+([*#])[ \t]+/g, '\n$1 ')
+    .split('\n')
+    .map((line) => {
+      const heading = /^\s*(?:#{1,6}\s+)?h([1-6])\.\s+(.*)$/.exec(line);
+      if (heading) return `${'#'.repeat(Number(heading[1]))} ${heading[2]}`;
+      return line.replace(/^\s*#\s+/, '1. ').replace(/^\s*\*\s+/, '- ');
+    })
+    .join('\n');
+}
+
 /** Builds a simple ADF document from plain text: one paragraph per line, URLs become links. */
 export function textToAdf(text: string): AdfNode {
   const paragraphs = text.split(/\r?\n/).map((line): AdfNode => {

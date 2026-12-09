@@ -1,4 +1,4 @@
-import { adfToMarkdown } from './adf';
+import { adfToMarkdown, wikiMarkupToMarkdown } from './adf';
 import { hiddenKeyMarker, jiraLabel, LABELS } from './config';
 import { extractSection, sectionItems } from './dor';
 import type { JiraIssue, NormalizedIssue } from './types';
@@ -35,7 +35,7 @@ export function normalizeIssue(
     status: fields.status.name,
     labels: fields.labels ?? [],
     priority: fields.priority?.name,
-    descriptionMarkdown: adfToMarkdown(fields.description),
+    descriptionMarkdown: wikiMarkupToMarkdown(adfToMarkdown(fields.description)),
     storyPoints: typeof points === 'number' ? points : undefined,
     blockers,
   };
