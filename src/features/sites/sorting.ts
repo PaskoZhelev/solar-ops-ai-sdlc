@@ -3,9 +3,8 @@ import type { Site } from '../../domain/types';
 
 export function sortSitesByName(sites: readonly Site[], direction: SortDirection = 'asc'): Site[] {
   const sorted = [...sites].sort((a, b) => {
-    if (a.name < b.name) return -1;
-    if (a.name > b.name) return 1;
-    return 0;
+    const comparison = a.name.localeCompare(b.name, undefined, { sensitivity: 'base' });
+    return direction === 'asc' ? comparison : -comparison;
   });
-  return direction === 'asc' ? sorted : sorted.reverse();
+  return sorted;
 }
